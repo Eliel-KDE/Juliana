@@ -8,15 +8,15 @@ import julianaImg from "@/assets/juliana.webp";
 export const Route = createFileRoute("/sobre")({
   head: () => ({
     meta: [
-      { title: `Sobre ${siteConfig.name} — Podologista` },
+      { title: `Sobre ${siteConfig.name} — Podóloga` },
       {
         name: "description",
-        content: `Conheça ${siteConfig.name}, podologista dedicada à saúde e bem-estar dos seus pés.`,
+        content: `Conheça ${siteConfig.name}, podóloga dedicada à saúde e bem-estar dos seus pés.`,
       },
-      { property: "og:title", content: `Sobre ${siteConfig.name} — Podologista` },
+      { property: "og:title", content: `Sobre ${siteConfig.name} — Podóloga` },
       {
         property: "og:description",
-        content: `Conheça ${siteConfig.name}, podologista dedicada à saúde e bem-estar dos seus pés.`,
+        content: `Conheça ${siteConfig.name}, podóloga dedicada à saúde e bem-estar dos seus pés.`,
       },
       { property: "og:url", content: "/sobre" },
     ],
@@ -35,7 +35,7 @@ function SobrePage() {
             <div className="relative overflow-hidden rounded-[2rem] border border-border shadow-elegant">
               <img
                 src={julianaImg}
-                alt={`Retrato de ${siteConfig.name}, podologista`}
+                alt={`Retrato de ${siteConfig.name}, podóloga`}
                 width={800}
                 height={1024}
                 loading="lazy"
@@ -49,7 +49,7 @@ function SobrePage() {
               {siteConfig.name}
             </h1>
             <p className="mt-2 text-sm uppercase tracking-[0.18em] text-muted-foreground">
-              Podologista
+              Podóloga
             </p>
             <div className="mt-6 space-y-4 text-muted-foreground">
               <p>

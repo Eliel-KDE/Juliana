@@ -25,7 +25,7 @@ export function Hero() {
             Pés saudáveis, <span className="italic text-secondary">passos leves</span>.
           </h1>
           <p className="mt-5 max-w-md text-lg text-muted-foreground">
-            {siteConfig.tagline}. Atendimento da podologista{" "}
+            {siteConfig.tagline}. Atendimento da podóloga{" "}
             <span className="font-medium text-foreground">{siteConfig.name}</span> com técnica,
             higiene e acolhimento.
           </p>

@@ -1,6 +1,6 @@
 export const siteConfig = {
   name: "Juliana Corrêa",
-  role: "Podologista",
+  role: "Podóloga",
   tagline: "Cuidado profissional para a saúde dos seus pés",
   description:
     "Clínica de podologia da Juliana Corrêa. Tratamentos para unha encravada, calosidades, micose, spa dos pés e reflexologia em ambiente higienizado e acolhedor.",
